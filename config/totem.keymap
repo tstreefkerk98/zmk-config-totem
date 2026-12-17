@@ -3,13 +3,13 @@
 //                                                        ▄▀▀▀▄  ▄  ▄▀▀▀▄  ▄  ▄▀▀▀▄  █  ▄▀▀▀▄
 //                                                        █   █  █  █   █  █  █   █  █  █   █
 //                                                         ▀▀▀   █   ▀▀▀   █   ▀▀▀   ▀   ▀▀▀
-//                                                               █      ▄▄▄█▄▄▄    █   █  
+//                                                               █      ▄▄▄█▄▄▄    █   █
 //                                                               ▀      █  █  █     █▄█
 //                                                             ▀▀▀▀▀    █  █  █      ▀
 //                                                                      ▀  ▀  ▀
 //
 // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-       
+
 
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
@@ -130,20 +130,20 @@ label= "BASE"                              ;
 label= "NAV"                              ;
 // ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 //             ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓   ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
-//             ┃     `     ┃     _     ┃     +     ┃     [     ┃     ]     ┃   ┃  PAGE_UP  ┃    HOME   ┃     UP    ┃    END    ┃           ┃
+//             ┃     `     ┃     _     ┃     +     ┃     [     ┃     ]     ┃   ┃  PAGE_UP  ┃    HOME   ┃     UP    ┃    END    ┃ ALT+S+CAP ┃
 //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-//             ┃     "     ┃   LALT -  ┃  LCTRL =  ┃  LGUI (   ┃     )     ┃   ┃ PAGE_DOWN ┃    LEFT   ┃    DOWN   ┃   RIGHT   ┃           ┃
+//             ┃     "     ┃   LALT -  ┃  LCTRL =  ┃  LGUI (   ┃     )     ┃   ┃ PAGE_DOWN ┃    LEFT   ┃    DOWN   ┃   RIGHT   ┃CTRL+S+CAP ┃
 // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
-// ┃           ┃     '     ┃     \     ┃     |     ┃     {     ┃     }     ┃   ┃    DEL    ┃    BACK   ┃DECLARATION┃  FORWARD  ┃           ┃           ┃
+// ┃           ┃     '     ┃     \     ┃     |     ┃     {     ┃     }     ┃   ┃    DEL    ┃    BACK   ┃DECLARATION┃  FORWARD  ┃ CAPS LOCK ┃           ┃
 // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 //                                     ┃           ┃     *     ┃           ┃   ┃   LSHFT   ┃  LS(BSPC) ┃ LS(ENTER) ┃
 //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
  bindings = <
 // ╷           ╷            ╷               ╷              ╷              ╷           ╷  ╷                ╷                ╷              ╷                 ╷           ╷           ╷
 
-                &kp GRAVE    &kp LS(MINUS)   &kp PLUS        &kp LBKT       &kp RBKT       &kp PAGE_UP      &kp HOME         &kp UP        &kp END           &none
-                &kp DQT      &ht LALT MINUS  &ht LCTRL EQUAL &ht LGUI LPAR  &kp RPAR       &kp PAGE_DOWN    &kp LEFT         &kp DOWN      &kp RIGHT         &none
-    &none       &kp APOS     &kp BSLH        &kp PIPE        &kp LS(LBKT)   &kp LS(RBKT)   &kp DEL          &kp LA(LEFT)     &kp F12       &kp LA(RIGHT)     &none       &none
+                &kp GRAVE    &kp LS(MINUS)   &kp PLUS        &kp LBKT       &kp RBKT       &kp PAGE_UP      &kp HOME         &kp UP        &kp END           &kp LA(LS(CAPS))
+                &kp DQT      &ht LALT MINUS  &ht LCTRL EQUAL &ht LGUI LPAR  &kp RPAR       &kp PAGE_DOWN    &kp LEFT         &kp DOWN      &kp RIGHT         &kp LC(LS(CAPS))
+    &none       &kp APOS     &kp BSLH        &kp PIPE        &kp LS(LBKT)   &kp LS(RBKT)   &kp DEL          &kp LA(LEFT)     &kp F12       &kp LA(RIGHT)     &kp CAPS    &none
                                              &none           &none          &none          &kp LSHFT        &kp LS(BSPC)     &kp LS(ENTER)
                         >;
                 };
@@ -226,9 +226,9 @@ label= "SYM2"                              ;
 label= "SYM3"                              ;
 // ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 //             ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓   ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
-//             ┃           ┃   LCLK    ┃    MUP    ┃    RCLK   ┃  SCRL_UP  ┃   ┃           ┃           ┃           ┃           ┃           ┃
+//             ┃           ┃   LCLK    ┃    MUP    ┃    RCLK   ┃  SCRL_UP  ┃   ┃  VOL_UP   ┃ PREVIOUS  ┃PLAY/PAUSE ┃   NEXT    ┃           ┃
 //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-//             ┃           ┃   MLEFT   ┃   MDOWN   ┃   MRIGHT  ┃ SCRL_DOWN ┃   ┃           ┃   LCLK    ┃   LCTRL   ┃   RCLK    ┃           ┃
+//             ┃           ┃   MLEFT   ┃   MDOWN   ┃   MRIGHT  ┃ SCRL_DOWN ┃   ┃ VOL_DOWN  ┃   LCLK    ┃   LCTRL   ┃   RCLK    ┃           ┃
 // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
 // ┃           ┃           ┃   SCRL_L  ┃   MCLK    ┃   SCRL_R  ┃SHFT_GUI_L ┃   ┃           ┃           ┃           ┃           ┃           ┃           ┃
 // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
@@ -237,8 +237,8 @@ label= "SYM3"                              ;
  bindings = <
 // ╷           ╷           ╷              ╷              ╷               ╷               ╷ ╷           ╷           ╷           ╷           ╷           ╷           ╷
 
-                &none       &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &msc SCRL_UP      &none       &none       &none       &none       &none
-                &none       &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &msc SCRL_DOWN    &none       &mkp LCLK   &kp LCTRL   &mkp RCLK   &none
+                &none       &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &msc SCRL_UP      &kp C_VOL_UP  &kp C_PREV  &kp C_PP   &kp C_NEXT &none
+                &none       &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &msc SCRL_DOWN    &kp C_VOL_DN  &mkp LCLK   &kp LCTRL   &mkp RCLK   &none
     &none       &none       &msc SCRL_LEFT &mkp MCLK      &msc SCRL_RIGHT &kp LS(LG(LEFT))  &none       &none       &none       &none       &none       &none
                                            &none          &none           &none             &none       &none       &none
                         >;
