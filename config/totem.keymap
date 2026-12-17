@@ -130,9 +130,9 @@ label= "BASE"                              ;
 label= "NAV"                              ;
 // ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 //             ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓   ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
-//             ┃     `     ┃     _     ┃     +     ┃     [     ┃     ]     ┃   ┃  PAGE_UP  ┃    HOME   ┃     UP    ┃    END    ┃ ALT+S+CAP ┃
+//             ┃     `     ┃     _     ┃     +     ┃     [     ┃     ]     ┃   ┃  PAGE_UP  ┃    HOME   ┃     UP    ┃    END    ┃ ALT+S+CAPS┃
 //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-//             ┃     "     ┃   LALT -  ┃  LCTRL =  ┃  LGUI (   ┃     )     ┃   ┃ PAGE_DOWN ┃    LEFT   ┃    DOWN   ┃   RIGHT   ┃CTRL+S+CAP ┃
+//             ┃     "     ┃   LALT -  ┃  LCTRL =  ┃  LGUI (   ┃     )     ┃   ┃ PAGE_DOWN ┃    LEFT   ┃    DOWN   ┃   RIGHT   ┃CTRL+S+CAPS┃
 // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
 // ┃           ┃     '     ┃     \     ┃     |     ┃     {     ┃     }     ┃   ┃    DEL    ┃    BACK   ┃DECLARATION┃  FORWARD  ┃ CAPS LOCK ┃           ┃
 // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
@@ -226,9 +226,9 @@ label= "SYM2"                              ;
 label= "SYM3"                              ;
 // ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 //             ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓   ┏━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
-//             ┃           ┃   LCLK    ┃    MUP    ┃    RCLK   ┃  SCRL_UP  ┃   ┃  VOL_UP   ┃ PREVIOUS  ┃PLAY/PAUSE ┃   NEXT    ┃           ┃
+//             ┃           ┃   LCLK    ┃    MUP    ┃    RCLK   ┃  SCRL_UP  ┃   ┃   VOL UP  ┃    PREV   ┃ PLAY/PAUSE┃    NEXT   ┃           ┃
 //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
-//             ┃           ┃   MLEFT   ┃   MDOWN   ┃   MRIGHT  ┃ SCRL_DOWN ┃   ┃ VOL_DOWN  ┃   LCLK    ┃   LCTRL   ┃   RCLK    ┃           ┃
+//             ┃           ┃   MLEFT   ┃   MDOWN   ┃   MRIGHT  ┃ SCRL_DOWN ┃   ┃  VOL DOWN ┃   LCLK    ┃   LCTRL   ┃   RCLK    ┃           ┃
 // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
 // ┃           ┃           ┃   SCRL_L  ┃   MCLK    ┃   SCRL_R  ┃SHFT_GUI_L ┃   ┃           ┃           ┃           ┃           ┃           ┃           ┃
 // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
@@ -237,7 +237,7 @@ label= "SYM3"                              ;
  bindings = <
 // ╷           ╷           ╷              ╷              ╷               ╷               ╷ ╷           ╷           ╷           ╷           ╷           ╷           ╷
 
-                &none       &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &msc SCRL_UP      &kp C_VOL_UP  &kp C_PREV  &kp C_PP   &kp C_NEXT &none
+                &none       &mkp LCLK      &mmv MOVE_UP   &mkp RCLK       &msc SCRL_UP      &kp C_VOL_UP  &kp C_PREV  &kp C_PP    &kp C_NEXT   &none
                 &none       &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &msc SCRL_DOWN    &kp C_VOL_DN  &mkp LCLK   &kp LCTRL   &mkp RCLK   &none
     &none       &none       &msc SCRL_LEFT &mkp MCLK      &msc SCRL_RIGHT &kp LS(LG(LEFT))  &none       &none       &none       &none       &none       &none
                                            &none          &none           &none             &none       &none       &none
